@@ -1,0 +1,92 @@
+id_bencana,jenis_bencana,severity_score,tingkat_keparahan
+00547884-7ad1-470d-9219-e37a68e4f050,Banjir,61.87,Tinggi
+0339de15-ee16-48db-a835-d63491c7469a,Banjir,9.8,Rendah
+04bad9aa-2358-4400-99a7-4a13e694a296,Longsor,14.55,Rendah
+05c0eb77-13ce-48c3-b8c5-2b50496bdb4f,Banjir,52.62,Tinggi
+0b0e535f-496e-4233-8f0a-ce47c3a3d38a,Cuaca Ekstrem,18.76,Rendah
+0ce48e05-89fc-44ec-8e55-439439a0dd31,Banjir,73.31,Tinggi
+0d0b7a57-5b4f-4d0c-9aa2-628e395f9fc2,Banjir,18.5,Rendah
+0e7f115a-d3f7-44ca-8b9c-e60974979cc6,Banjir,66.4,Tinggi
+1092d566-7414-436a-89e5-53d2c2d78b01,Longsor,11.42,Rendah
+1100cc63-1338-4aa9-8750-a3a84a4ca221,Banjir,62.59,Tinggi
+16fb5d91-3d24-46e8-a504-5629bfac9062,Banjir,75.74,Sangat Tinggi
+20173451-d685-49ee-a998-01b858713a32,Banjir,32.71,Sedang
+26d8ec0b-e160-4d4e-9e59-b0e57222f88c,Banjir,24.52,Rendah
+2c571630-011b-46ec-bb86-78080b80b2e5,Banjir,18.09,Rendah
+31029f47-dda2-4b0d-b49d-4e39d8f2229d,Banjir,37.12,Sedang
+320affe5-24d5-41ed-9939-34c63bca738c,Banjir,80.51,Sangat Tinggi
+336c5bd2-11ad-4409-b284-2936dd7a76ee,Banjir,39.69,Sedang
+3409187a-e275-46a2-8774-58fd3ed4895f,Banjir,20.27,Rendah
+373294d5-b6e5-491c-adcd-c78d7e0348ba,Kebakaran Permukiman,21.77,Rendah
+38ad47dc-2572-45e5-becc-d2128b4e68d6,Banjir,18.57,Rendah
+39423d06-8eed-4fea-9770-8293412683e2,Banjir,22.39,Rendah
+396cf565-f1d2-4556-9599-e5b0d13bfbdf,Cuaca Ekstrem,0.0,Rendah
+3b7f7284-0c8e-4b23-a26b-7a9c73fdb547,Banjir,42.21,Sedang
+3ca7ff22-00f8-4504-9360-c8e3442823cb,Banjir,0.0,Rendah
+3d39324e-913f-45fc-9e4a-7fd9794a6c69,Gelombang Pasang / Abrasi,9.09,Rendah
+3de1fbf6-3dc5-419c-8470-18569578b529,Banjir,19.71,Rendah
+40b76943-0480-49ef-904c-bd9142361442,Banjir,81.86,Sangat Tinggi
+49f3fcf2-c2c0-4d82-878d-155eebaec3bd,Banjir,64.84,Tinggi
+4b50f5ee-ae27-4306-a3f0-fe122570d367,Banjir,56.75,Tinggi
+4ea98157-6c68-4cb4-b1d4-f8c7afd4e716,Banjir,37.8,Sedang
+4f146331-a927-4d6f-ba9b-99ec02e56857,Banjir,20.59,Rendah
+4f3c19ea-5f1e-44b2-b769-eae8d8795ce8,Kebakaran Permukiman,12.63,Rendah
+55bfab9f-63f1-4da6-b527-63b1f2eb8cae,Gelombang Pasang / Abrasi,12.47,Rendah
+576347d7-967e-4f3f-8b45-5c370220a4fa,Banjir,81.06,Sangat Tinggi
+57f1659e-437c-4d68-8b9f-f99f4108c163,Banjir,78.52,Sangat Tinggi
+6bade48f-5ede-4fdf-8ade-2110d611650c,Banjir,16.77,Rendah
+6db3c8b2-8247-4f1c-b533-eafa45550f4a,Banjir,27.54,Sedang
+7079db03-6567-4d88-80e3-9fde5b45658a,Banjir,36.54,Sedang
+71dd0b7d-71c0-4a4e-9b15-a9b887d1d185,Cuaca Ekstrem,27.12,Sedang
+72bc2526-03e1-48b8-837e-3001dc6c0c0d,Banjir,74.04,Tinggi
+794b8cdd-22b8-41e2-b159-89f67509375e,Banjir,37.22,Sedang
+7961cdc2-18d7-4406-9261-82e7873d78fa,Banjir,50.44,Tinggi
+7a2eae15-b538-4e7a-a25e-cd1dd8bc7db0,Banjir,23.03,Rendah
+81692a8b-906f-4ae5-a1c3-86bcae89675a,Banjir,28.85,Sedang
+83772875-38a8-4f77-b3a2-3fc054ab21dc,Banjir,62.57,Tinggi
+88db9a64-df15-4be3-93ff-9df91570f8e6,Banjir,10.92,Rendah
+8fdac689-3c89-4d0f-ae34-f7d23d95191d,Banjir,62.48,Tinggi
+900e7812-418f-479b-8a83-48659a6cd299,Banjir,16.53,Rendah
+9942106c-538d-479f-9c19-f3ac08c3a06c,Banjir,98.98,Sangat Tinggi
+9956d8e0-bdae-45ec-8fac-4c0dcd544c52,Banjir,14.55,Rendah
+a18356c2-253a-421d-aff4-39fe4aa6f234,Cuaca Ekstrem,13.65,Rendah
+a1aaae70-20f8-4733-82ee-6af8a5a3c12a,Banjir,33.17,Sedang
+a33bf945-966f-4db0-afcc-96aa2f04833b,Banjir,62.28,Tinggi
+a5432b70-c4cb-4f28-b410-3472ba8d0ba8,Banjir,37.65,Sedang
+a5ab3bad-de38-4dfe-bfb9-9dfac50b77ae,Banjir,14.18,Rendah
+a6c1c050-08d9-4b3e-becd-5b47819c92c4,Banjir,47.39,Sedang
+ada99868-a0a2-464f-bd88-1cc2169a984c,Banjir,9.9,Rendah
+b11503df-710a-4ac3-86f0-4429c9369ea5,Banjir,17.31,Rendah
+b5c8e6e3-ca6e-44cd-8cc9-c01705a2500f,Banjir,15.82,Rendah
+c2ac5fed-981d-48a1-9f0f-438def43275d,Cuaca Ekstrem,15.97,Rendah
+c2baa8e3-4513-4b9f-8c72-ffda912e3dfa,Banjir,69.78,Tinggi
+c3d00960-151b-42dd-b33b-bc4e669b3300,Banjir,63.18,Tinggi
+c72e6f9e-de29-4d07-87de-48f3b460695d,Banjir,36.01,Sedang
+c806d94d-3873-47c2-b8e6-d0abe6d87920,Banjir,16.38,Rendah
+c9f150c6-5521-44a8-9b64-167c6bd53fde,Banjir,54.0,Tinggi
+ca7fa5f1-534d-44ee-891b-85bd2a457f73,Banjir,21.53,Rendah
+ccb04e81-c570-4239-bee6-3ecccef95f7b,Banjir,18.77,Rendah
+cec03af3-bf17-4986-aa84-3fe828057ce9,Banjir,18.78,Rendah
+d2be6749-a4e7-4657-a53b-79b87a1df254,Banjir,50.43,Tinggi
+d44d17ef-86c3-45f5-a98b-19b0ea27b561,Banjir,81.99,Sangat Tinggi
+d5ab7360-805e-411e-9d28-50438b04a2c4,Banjir,49.1,Sedang
+d65a6a4c-6528-443b-87d5-4a1563b362d7,Banjir,28.49,Sedang
+d6e2b26e-9543-47e7-b968-7f3e6b3ed3ad,Banjir,28.52,Sedang
+d74946b2-fab3-4f9b-a283-3617b285235d,Cuaca Ekstrem,14.18,Rendah
+da8949c7-e04e-48af-955a-58b9d352a047,Gelombang Pasang / Abrasi,11.54,Rendah
+dba26ceb-76d2-4295-8b51-2e3bda4a5ca1,Cuaca Ekstrem,11.08,Rendah
+dbc1c5f8-6a4c-4769-ac3d-9aab1d027f10,Banjir,45.0,Sedang
+dc02b2d8-9bd6-4792-b372-4acbe5dcf4e7,Banjir,36.21,Sedang
+dd358fdb-f41a-4436-a6e0-f0e2a0c7ce51,Banjir,65.45,Tinggi
+dde873b9-a52e-45ba-9475-6ab617b3e71b,Banjir,88.21,Sangat Tinggi
+e1405405-b395-40f6-925a-e0c7bb5b5a72,Banjir,30.0,Sedang
+ecc89c57-3935-475d-bcd7-42c28d7c3064,Banjir,25.27,Sedang
+ee04a909-9da4-4d04-8ef3-b2e9b95e339c,Banjir,58.3,Tinggi
+ee48255d-8d1b-49ca-a9d2-ddb8c69190e8,Banjir,67.17,Tinggi
+f4af56be-2e8d-4a17-a1a3-386b62f2005c,Banjir,18.47,Rendah
+f5aab6df-11fa-49c3-9a68-41009456b6d5,Banjir,25.03,Sedang
+f966f7cd-6ec5-4b8b-81d0-d0ab875417b0,Banjir,34.97,Sedang
+fa1a79ab-20b6-4a88-8a5f-d0e3b4bec566,Banjir,15.67,Rendah
+fa217afb-70be-46bc-a2f4-d5f9a669c5d0,Banjir,85.85,Sangat Tinggi
+fae29aa2-dbb2-4426-b248-de15cf7db7fa,Longsor,6.5,Rendah
+fe8834cc-d0f5-43de-a872-f765c6cbc9cd,Banjir,42.11,Sedang

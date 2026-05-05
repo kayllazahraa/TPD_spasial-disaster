@@ -1,0 +1,92 @@
+id_bencana,kode_provinsi_bnpb_raw,provinsi_bnpb_raw,kode_kabupaten_bnpb_raw,kabupaten_bnpb_raw,kode_prov_bnpb_split,kode_kab_bnpb_clean,kdprov,kdkab,nmprov,nmkab,match_method
+04bad9aa-2358-4400-99a7-4a13e694a296,13,Sumatera Barat,13.08,Pasaman,13,08,13,09,SUMATERA BARAT,PASAMAN,matched_stage1_basic
+88db9a64-df15-4be3-93ff-9df91570f8e6,12,Sumatera Utara,12.04,Nias,12,04,12,01,SUMATERA UTARA,NIAS,matched_stage1_basic
+38ad47dc-2572-45e5-becc-d2128b4e68d6,12,Sumatera Utara,12.14,Nias Selatan,12,14,12,14,SUMATERA UTARA,NIAS SELATAN,matched_stage1_basic
+7a2eae15-b538-4e7a-a25e-cd1dd8bc7db0,13,Sumatera Barat,13.08,Pasaman,13,08,13,09,SUMATERA BARAT,PASAMAN,matched_stage1_basic
+cec03af3-bf17-4986-aa84-3fe828057ce9,13,Sumatera Barat,13.11,Solok Selatan,13,11,13,10,SUMATERA BARAT,SOLOK SELATAN,matched_stage1_basic
+dc02b2d8-9bd6-4792-b372-4acbe5dcf4e7,12,Sumatera Utara,12.18,Serdang Bedagai,12,18,12,18,SUMATERA UTARA,SERDANG BEDAGAI,matched_stage1_basic
+26d8ec0b-e160-4d4e-9e59-b0e57222f88c,12,Sumatera Utara,12.09,Asahan,12,09,12,08,SUMATERA UTARA,ASAHAN,matched_stage1_basic
+794b8cdd-22b8-41e2-b159-89f67509375e,13,Sumatera Barat,13.09,Kepulauan Mentawai,13,09,13,01,SUMATERA BARAT,KEPULAUAN MENTAWAI,matched_stage1_basic
+c9f150c6-5521-44a8-9b64-167c6bd53fde,11,Aceh,11.07,Pidie,11,07,11,09,ACEH,PIDIE,matched_stage1_basic
+336c5bd2-11ad-4409-b284-2936dd7a76ee,12,Sumatera Utara,12.19,Batu Bara,12,19,12,19,SUMATERA UTARA,BATU BARA,matched_stage1_basic
+dd358fdb-f41a-4436-a6e0-f0e2a0c7ce51,13,Sumatera Barat,13.02,Solok,13,02,13,03,SUMATERA BARAT,SOLOK,matched_stage1_basic
+8fdac689-3c89-4d0f-ae34-f7d23d95191d,11,Aceh,11.02,Aceh Tenggara,11,02,11,04,ACEH,ACEH TENGGARA,matched_stage1_basic
+a33bf945-966f-4db0-afcc-96aa2f04833b,12,Sumatera Utara,12.07,Deli Serdang,12,07,12,12,SUMATERA UTARA,DELI SERDANG,matched_stage1_basic
+72bc2526-03e1-48b8-837e-3001dc6c0c0d,11,Aceh,11.17,Bener Meriah,11,17,11,17,ACEH,BENER MERIAH,matched_stage1_basic
+a5432b70-c4cb-4f28-b410-3472ba8d0ba8,11,Aceh,11.05,Aceh Barat,11,05,11,07,ACEH,ACEH BARAT,matched_stage1_basic
+ee04a909-9da4-4d04-8ef3-b2e9b95e339c,13,Sumatera Barat,13.12,Pasaman Barat,13,12,13,12,SUMATERA BARAT,PASAMAN BARAT,matched_stage1_basic
+dde873b9-a52e-45ba-9475-6ab617b3e71b,11,Aceh,11.16,Aceh Tamiang,11,16,11,14,ACEH,ACEH TAMIANG,matched_stage1_basic
+ada99868-a0a2-464f-bd88-1cc2169a984c,12,Sumatera Utara,12.24,Nias Utara,12,24,12,24,SUMATERA UTARA,NIAS UTARA,matched_stage1_basic
+0d0b7a57-5b4f-4d0c-9aa2-628e395f9fc2,11,Aceh,11.06,Aceh Besar,11,06,11,08,ACEH,ACEH BESAR,matched_stage1_basic
+320affe5-24d5-41ed-9939-34c63bca738c,11,Aceh,11.15,Nagan Raya,11,15,11,15,ACEH,NAGAN RAYA,matched_stage1_basic
+dbc1c5f8-6a4c-4769-ac3d-9aab1d027f10,11,Aceh,11.10,Aceh Singkil,11,10,11,02,ACEH,ACEH SINGKIL,matched_stage1_basic
+49f3fcf2-c2c0-4d82-878d-155eebaec3bd,12,Sumatera Utara,12.05,Langkat,12,05,12,13,SUMATERA UTARA,LANGKAT,matched_stage1_basic
+1100cc63-1338-4aa9-8750-a3a84a4ca221,11,Aceh,11.13,Gayo Lues,11,13,11,13,ACEH,GAYO LUES,matched_stage1_basic
+fa217afb-70be-46bc-a2f4-d5f9a669c5d0,11,Aceh,11.18,Pidie Jaya,11,18,11,18,ACEH,PIDIE JAYA,matched_stage1_basic
+d2be6749-a4e7-4657-a53b-79b87a1df254,12,Sumatera Utara,12.16,Humbang Hasundutan,12,16,12,15,SUMATERA UTARA,HUMBANG HASUNDUTAN,matched_stage1_basic
+b11503df-710a-4ac3-86f0-4429c9369ea5,12,Sumatera Utara,12.04,Nias,12,04,12,01,SUMATERA UTARA,NIAS,matched_stage1_basic
+81692a8b-906f-4ae5-a1c3-86bcae89675a,12,Sumatera Utara,12.15,Pakpak Bharat,12,15,12,16,SUMATERA UTARA,PAKPAK BHARAT,matched_stage1_basic
+1092d566-7414-436a-89e5-53d2c2d78b01,11,Aceh,11.05,Aceh Barat,11,05,11,07,ACEH,ACEH BARAT,matched_stage1_basic
+16fb5d91-3d24-46e8-a504-5629bfac9062,11,Aceh,11.04,Aceh Tengah,11,04,11,06,ACEH,ACEH TENGAH,matched_stage1_basic
+d74946b2-fab3-4f9b-a283-3617b285235d,12,Sumatera Utara,12.13,Mandailing Natal,12,13,12,02,SUMATERA UTARA,MANDAILING NATAL,matched_stage1_basic
+c3d00960-151b-42dd-b33b-bc4e669b3300,12,Sumatera Utara,12.02,Tapanuli Utara,12,02,12,05,SUMATERA UTARA,TAPANULI UTARA,matched_stage1_basic
+57f1659e-437c-4d68-8b9f-f99f4108c163,12,Sumatera Utara,12.03,Tapanuli Selatan,12,03,12,03,SUMATERA UTARA,TAPANULI SELATAN,matched_stage1_basic
+3b7f7284-0c8e-4b23-a26b-7a9c73fdb547,12,Sumatera Utara,12.14,Nias Selatan,12,14,12,14,SUMATERA UTARA,NIAS SELATAN,matched_stage1_basic
+4ea98157-6c68-4cb4-b1d4-f8c7afd4e716,11,Aceh,11.01,Aceh Selatan,11,01,11,03,ACEH,ACEH SELATAN,matched_stage1_basic
+a6c1c050-08d9-4b3e-becd-5b47819c92c4,13,Sumatera Barat,13.01,Pesisir Selatan,13,01,13,02,SUMATERA BARAT,PESISIR SELATAN,matched_stage1_basic
+f966f7cd-6ec5-4b8b-81d0-d0ab875417b0,13,Sumatera Barat,13.07,Lima Puluh Kota,13,07,13,08,SUMATERA BARAT,LIMA PULUH KOTA,matched_stage1_basic
+d44d17ef-86c3-45f5-a98b-19b0ea27b561,12,Sumatera Utara,12.01,Tapanuli Tengah,12,01,12,04,SUMATERA UTARA,TAPANULI TENGAH,matched_stage1_basic
+7961cdc2-18d7-4406-9261-82e7873d78fa,13,Sumatera Barat,13.04,Tanah Datar,13,04,13,05,SUMATERA BARAT,TANAH DATAR,matched_stage1_basic
+576347d7-967e-4f3f-8b45-5c370220a4fa,13,Sumatera Barat,13.06,Agam,13,06,13,07,SUMATERA BARAT,AGAM,matched_stage1_basic
+0ce48e05-89fc-44ec-8e55-439439a0dd31,11,Aceh,11.11,Bireuen,11,11,11,10,ACEH,BIREUEN,matched_stage1_basic
+7079db03-6567-4d88-80e3-9fde5b45658a,12,Sumatera Utara,12.13,Mandailing Natal,12,13,12,02,SUMATERA UTARA,MANDAILING NATAL,matched_stage1_basic
+c2baa8e3-4513-4b9f-8c72-ffda912e3dfa,13,Sumatera Barat,13.05,Padang Pariaman,13,05,13,06,SUMATERA BARAT,PADANG PARIAMAN,matched_stage1_basic
+9942106c-538d-479f-9c19-f3ac08c3a06c,11,Aceh,11.08,Aceh Utara,11,08,11,11,ACEH,ACEH UTARA,matched_stage1_basic
+40b76943-0480-49ef-904c-bd9142361442,11,Aceh,11.03,Aceh Timur,11,03,11,05,ACEH,ACEH TIMUR,matched_stage1_basic
+ca7fa5f1-534d-44ee-891b-85bd2a457f73,11,Aceh,11.14,Aceh Jaya,11,14,11,16,ACEH,ACEH JAYA,matched_stage1_basic
+3ca7ff22-00f8-4504-9360-c8e3442823cb,11,Aceh,11.13,Gayo Lues,11,13,11,13,ACEH,GAYO LUES,matched_stage1_basic
+0339de15-ee16-48db-a835-d63491c7469a,12,Sumatera Utara,12.09,Asahan,12,09,12,08,SUMATERA UTARA,ASAHAN,matched_stage1_basic
+9956d8e0-bdae-45ec-8fac-4c0dcd544c52,11,Aceh,11.03,Aceh Timur,11,03,11,05,ACEH,ACEH TIMUR,matched_stage1_basic
+3409187a-e275-46a2-8774-58fd3ed4895f,11,Aceh,11.14,Aceh Jaya,11,14,11,16,ACEH,ACEH JAYA,matched_stage1_basic
+900e7812-418f-479b-8a83-48659a6cd299,12,Sumatera Utara,12.05,Langkat,12,05,12,13,SUMATERA UTARA,LANGKAT,matched_stage1_basic
+b5c8e6e3-ca6e-44cd-8cc9-c01705a2500f,11,Aceh,11.06,Aceh Besar,11,06,11,08,ACEH,ACEH BESAR,matched_stage1_basic
+4f146331-a927-4d6f-ba9b-99ec02e56857,12,Sumatera Utara,12.07,Deli Serdang,12,07,12,12,SUMATERA UTARA,DELI SERDANG,matched_stage1_basic
+da8949c7-e04e-48af-955a-58b9d352a047,13,Sumatera Barat,13.05,Padang Pariaman,13,05,13,06,SUMATERA BARAT,PADANG PARIAMAN,matched_stage1_basic
+373294d5-b6e5-491c-adcd-c78d7e0348ba,11,Aceh,11.05,Aceh Barat,11,05,11,07,ACEH,ACEH BARAT,matched_stage1_basic
+3de1fbf6-3dc5-419c-8470-18569578b529,11,Aceh,11.14,Aceh Jaya,11,14,11,16,ACEH,ACEH JAYA,matched_stage1_basic
+fa1a79ab-20b6-4a88-8a5f-d0e3b4bec566,11,Aceh,11.03,Aceh Timur,11,03,11,05,ACEH,ACEH TIMUR,matched_stage1_basic
+dba26ceb-76d2-4295-8b51-2e3bda4a5ca1,13,Sumatera Barat,13.05,Padang Pariaman,13,05,13,06,SUMATERA BARAT,PADANG PARIAMAN,matched_stage1_basic
+2c571630-011b-46ec-bb86-78080b80b2e5,12,Sumatera Utara,12.24,Nias Utara,12,24,12,24,SUMATERA UTARA,NIAS UTARA,matched_stage1_basic
+55bfab9f-63f1-4da6-b527-63b1f2eb8cae,12,Sumatera Utara,12.01,Tapanuli Tengah,12,01,12,04,SUMATERA UTARA,TAPANULI TENGAH,matched_stage1_basic
+6db3c8b2-8247-4f1c-b533-eafa45550f4a,11,Aceh,11.14,Aceh Jaya,11,14,11,16,ACEH,ACEH JAYA,matched_stage1_basic
+d6e2b26e-9543-47e7-b968-7f3e6b3ed3ad,11,Aceh,11.05,Aceh Barat,11,05,11,07,ACEH,ACEH BARAT,matched_stage1_basic
+ccb04e81-c570-4239-bee6-3ecccef95f7b,12,Sumatera Utara,12.07,Deli Serdang,12,07,12,12,SUMATERA UTARA,DELI SERDANG,matched_stage1_basic
+ecc89c57-3935-475d-bcd7-42c28d7c3064,12,Sumatera Utara,12.07,Deli Serdang,12,07,12,12,SUMATERA UTARA,DELI SERDANG,matched_stage1_basic
+d65a6a4c-6528-443b-87d5-4a1563b362d7,12,Sumatera Utara,12.18,Serdang Bedagai,12,18,12,18,SUMATERA UTARA,SERDANG BEDAGAI,matched_stage1_basic
+39423d06-8eed-4fea-9770-8293412683e2,12,Sumatera Utara,12.07,Deli Serdang,12,07,12,12,SUMATERA UTARA,DELI SERDANG,matched_stage1_basic
+a5ab3bad-de38-4dfe-bfb9-9dfac50b77ae,12,Sumatera Utara,12.18,Serdang Bedagai,12,18,12,18,SUMATERA UTARA,SERDANG BEDAGAI,matched_stage1_basic
+c806d94d-3873-47c2-b8e6-d0abe6d87920,12,Sumatera Utara,12.19,Batu Bara,12,19,12,19,SUMATERA UTARA,BATU BARA,matched_stage1_basic
+f4af56be-2e8d-4a17-a1a3-386b62f2005c,12,Sumatera Utara,12.08,Simalungun,12,08,12,09,SUMATERA UTARA,SIMALUNGUN,matched_stage1_basic
+a18356c2-253a-421d-aff4-39fe4aa6f234,12,Sumatera Utara,12.19,Batu Bara,12,19,12,19,SUMATERA UTARA,BATU BARA,matched_stage1_basic
+c2ac5fed-981d-48a1-9f0f-438def43275d,12,Sumatera Utara,12.18,Serdang Bedagai,12,18,12,18,SUMATERA UTARA,SERDANG BEDAGAI,matched_stage1_basic
+396cf565-f1d2-4556-9599-e5b0d13bfbdf,13,Sumatera Barat,13.76,Kota Payakumbuh,13,76,13,76,SUMATERA BARAT,PAYAKUMBUH,matched_stage2_normalized
+05c0eb77-13ce-48c3-b8c5-2b50496bdb4f,12,Sumatera Utara,12.71,Kota Medan,12,71,12,75,SUMATERA UTARA,MEDAN,matched_stage2_normalized
+fe8834cc-d0f5-43de-a872-f765c6cbc9cd,13,Sumatera Barat,13.72,Kota Solok,13,72,13,72,SUMATERA BARAT,SOLOK,matched_stage2_normalized
+20173451-d685-49ee-a998-01b858713a32,12,Sumatera Utara,12.76,Kota Tebing Tinggi,12,76,12,74,SUMATERA UTARA,TEBING TINGGI,matched_stage2_normalized
+a1aaae70-20f8-4733-82ee-6af8a5a3c12a,12,Sumatera Utara,12.75,Kota Binjai,12,75,12,76,SUMATERA UTARA,BINJAI,matched_stage2_normalized
+4b50f5ee-ae27-4306-a3f0-fe122570d367,13,Sumatera Barat,13.74,Kota Padang Panjang,13,74,13,74,SUMATERA BARAT,PADANG PANJANG,matched_stage2_normalized
+d5ab7360-805e-411e-9d28-50438b04a2c4,11,Aceh,11.75,Kota Subulussalam,11,75,11,75,ACEH,SUBULUSSALAM,matched_stage2_normalized
+00547884-7ad1-470d-9219-e37a68e4f050,11,Aceh,11.73,Kota Lhokseumawe,11,73,11,74,ACEH,LHOKSEUMAWE,matched_stage2_normalized
+83772875-38a8-4f77-b3a2-3fc054ab21dc,11,Aceh,11.74,Kota Langsa,11,74,11,73,ACEH,LANGSA,matched_stage2_normalized
+c72e6f9e-de29-4d07-87de-48f3b460695d,12,Sumatera Utara,12.77,Kota Padang Sidempuan,12,77,12,77,SUMATERA UTARA,PADANGSIDIMPUAN,matched_stage2_normalized
+ee48255d-8d1b-49ca-a9d2-ddb8c69190e8,12,Sumatera Utara,12.73,Kota Sibolga,12,73,12,71,SUMATERA UTARA,SIBOLGA,matched_stage2_normalized
+fae29aa2-dbb2-4426-b248-de15cf7db7fa,13,Sumatera Barat,13.75,Kota Bukittinggi,13,75,13,75,SUMATERA BARAT,BUKITTINGGI,matched_stage2_normalized
+31029f47-dda2-4b0d-b49d-4e39d8f2229d,13,Sumatera Barat,13.77,Kota Pariaman,13,77,13,77,SUMATERA BARAT,PARIAMAN,matched_stage2_normalized
+0e7f115a-d3f7-44ca-8b9c-e60974979cc6,13,Sumatera Barat,13.71,Kota Padang,13,71,13,71,SUMATERA BARAT,PADANG,matched_stage2_normalized
+4f3c19ea-5f1e-44b2-b769-eae8d8795ce8,12,Sumatera Utara,12.71,Kota Medan,12,71,12,75,SUMATERA UTARA,MEDAN,matched_stage2_normalized
+0b0e535f-496e-4233-8f0a-ce47c3a3d38a,12,Sumatera Utara,12.71,Kota Medan,12,71,12,75,SUMATERA UTARA,MEDAN,matched_stage2_normalized
+3d39324e-913f-45fc-9e4a-7fd9794a6c69,13,Sumatera Barat,13.71,Kota Padang,13,71,13,71,SUMATERA BARAT,PADANG,matched_stage2_normalized
+6bade48f-5ede-4fdf-8ade-2110d611650c,12,Sumatera Utara,12.78,Kota Gunungsitoli,12,78,12,78,SUMATERA UTARA,GUNUNGSITOLI,matched_stage2_normalized
+f5aab6df-11fa-49c3-9a68-41009456b6d5,12,Sumatera Utara,12.76,Kota Tebing Tinggi,12,76,12,74,SUMATERA UTARA,TEBING TINGGI,matched_stage2_normalized
+e1405405-b395-40f6-925a-e0c7bb5b5a72,12,Sumatera Utara,12.71,Kota Medan,12,71,12,75,SUMATERA UTARA,MEDAN,matched_stage2_normalized
+71dd0b7d-71c0-4a4e-9b15-a9b887d1d185,13,Sumatera Barat,13.72,Kota Solok,13,72,13,72,SUMATERA BARAT,SOLOK,matched_stage2_normalized

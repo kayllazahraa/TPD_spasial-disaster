@@ -1,0 +1,92 @@
+id,Tanggal / Waktu Kejadian,Minggu,Bulan,Tahun,Kode Provinsi,Provinsi,Kode Kabupaten,Kabupaten,Kode Jenis Kejadian,Nama Kejadian,Jenis Bencana,is_bencana,Jumlah Kejadian,Meninggal,Hilang,Luka / Sakit,menderita_mengungsi,Rumah Rusak Berat,Rumah Rusak Sedang,Rumah Rusak Ringan,Rumah Terendam,Satuan Pendidikan Rusak,Rumah Ibadat Rusak,Fasilitas Pelayanan Kesehatan Rusak,Kantor Rusak,Jembatan Rusak
+04bad9aa-2358-4400-99a7-4a13e694a296,2025-12-21 01:00:00.609,51,12,2025,13,Sumatera Barat,13.08,Pasaman,1020,Tanah Longsor,Longsor,True,1.0,0,0,0,200,0,0,0,40,0,0,0,0,0
+88db9a64-df15-4be3-93ff-9df91570f8e6,2025-12-20 08:00:00.784,51,12,2025,12,Sumatera Utara,12.04,Nias,1012,Banjir Bandang,Banjir,True,1.0,0,0,0,70,0,0,0,14,0,0,0,0,0
+38ad47dc-2572-45e5-becc-d2128b4e68d6,2025-12-10 10:00:00.335,50,12,2025,12,Sumatera Utara,12.14,Nias Selatan,1010,Banjir,Banjir,True,1.0,0,0,0,918,1,0,0,86,0,0,0,0,0
+7a2eae15-b538-4e7a-a25e-cd1dd8bc7db0,2025-11-29 20:47:23.519,48,11,2025,13,Sumatera Barat,13.08,Pasaman,1010,Banjir,Banjir,True,1.0,0,0,0,0,557,4,21,361,9,5,0,0,6
+396cf565-f1d2-4556-9599-e5b0d13bfbdf,2025-11-29 20:43:19.033,48,11,2025,13,Sumatera Barat,13.76,Kota Payakumbuh,1040,Cuaca Ekstrem,Cuaca ekstrem,True,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cec03af3-bf17-4986-aa84-3fe828057ce9,2025-11-29 19:05:13.369,48,11,2025,13,Sumatera Barat,13.11,Solok Selatan,1010,Banjir,Banjir,True,1.0,0,0,0,312,0,0,0,78,0,0,0,0,1
+05c0eb77-13ce-48c3-b8c5-2b50496bdb4f,2025-11-27 18:00:00.624,48,11,2025,12,Sumatera Utara,12.71,Kota Medan,1010,Banjir,Banjir,True,1.0,12,0,0,46587,384,220,99,3098,0,0,0,0,0
+dc02b2d8-9bd6-4792-b372-4acbe5dcf4e7,2025-11-27 18:00:00.451,48,11,2025,12,Sumatera Utara,12.18,Serdang Bedagai,1010,Banjir,Banjir,True,1.0,0,0,0,73448,0,1,55,16679,0,0,0,0,0
+26d8ec0b-e160-4d4e-9e59-b0e57222f88c,2025-11-27 17:23:34.566,48,11,2025,12,Sumatera Utara,12.09,Asahan,1010,Banjir,Banjir,True,1.0,0,0,0,3149,0,0,0,643,0,0,0,0,0
+794b8cdd-22b8-41e2-b159-89f67509375e,2025-11-27 16:45:32.071,48,11,2025,13,Sumatera Barat,13.09,Kepulauan Mentawai,1010,Banjir,Banjir,True,1.0,0,0,0,7170,530,0,0,0,6,18,2,8,7
+fe8834cc-d0f5-43de-a872-f765c6cbc9cd,2025-11-27 16:00:00.872,48,11,2025,13,Sumatera Barat,13.72,Kota Solok,1010,Banjir,Banjir,True,1.0,1,0,0,9375,4,2,29,2233,1,16,0,0,0
+c9f150c6-5521-44a8-9b64-167c6bd53fde,2025-11-27 08:30:00.574,48,11,2025,11,Aceh,11.07,Pidie,1010,Banjir,Banjir,True,1.0,1,0,0,43538,803,2708,2041,0,103,5,10,4,0
+20173451-d685-49ee-a998-01b858713a32,2025-11-27 06:14:00.683,48,11,2025,12,Sumatera Utara,12.76,Kota Tebing Tinggi,1010,Banjir,Banjir,True,1.0,0,0,0,24332,1,2,71,6971,0,0,0,0,0
+336c5bd2-11ad-4409-b284-2936dd7a76ee,2025-11-27 05:00:00.564,48,11,2025,12,Sumatera Utara,12.19,Batu Bara,1010,Banjir,Banjir,True,1.0,0,0,0,55596,11,41,46,13016,0,0,0,0,4
+dd358fdb-f41a-4436-a6e0-f0e2a0c7ce51,2025-11-27 00:00:00.546,48,11,2025,13,Sumatera Barat,13.02,Solok,1010,Banjir,Banjir,True,1.0,0,0,88,49306,153,58,127,2353,25,14,0,1,18
+a1aaae70-20f8-4733-82ee-6af8a5a3c12a,2025-11-26 18:00:00.272,48,11,2025,12,Sumatera Utara,12.75,Kota Binjai,1010,Banjir,Banjir,True,1.0,0,0,0,28739,22,15,0,7672,0,0,0,0,0
+8fdac689-3c89-4d0f-ae34-f7d23d95191d,2025-11-26 15:31:00.165,48,11,2025,11,Aceh,11.02,Aceh Tenggara,1010,Banjir,Banjir,True,1.0,14,1,3,14205,383,76,1559,0,49,18,19,0,16
+a33bf945-966f-4db0-afcc-96aa2f04833b,2025-11-26 15:15:00.805,48,11,2025,12,Sumatera Utara,12.07,Deli Serdang,1010,Banjir,Banjir,True,1.0,17,0,0,331111,8,5,69,64626,0,0,0,0,0
+72bc2526-03e1-48b8-837e-3001dc6c0c0d,2025-11-26 11:41:59.258,48,11,2025,11,Aceh,11.17,Bener Meriah,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,30,14,12,183058,854,186,371,0,48,5,12,0,144
+a5432b70-c4cb-4f28-b410-3472ba8d0ba8,2025-11-26 11:30:00.412,48,11,2025,11,Aceh,11.05,Aceh Barat,1010,Banjir,Banjir,True,1.0,0,0,0,30884,50,21,116,0,49,8,0,0,11
+4b50f5ee-ae27-4306-a3f0-fe122570d367,2025-11-26 11:24:22.642,48,11,2025,13,Sumatera Barat,13.74,Kota Padang Panjang,1010,Banjir,Banjir,True,1.0,17,29,3,359,40,2,356,0,26,5,2,0,4
+ee04a909-9da4-4d04-8ef3-b2e9b95e339c,2025-11-26 11:22:43.976,48,11,2025,13,Sumatera Barat,13.12,Pasaman Barat,1010,Banjir,Banjir,True,1.0,5,3,0,61325,30,16,37,2591,31,10,3,2,5
+d5ab7360-805e-411e-9d28-50438b04a2c4,2025-11-26 11:22:00.031,48,11,2025,11,Aceh,11.75,Kota Subulussalam,1010,Banjir,Banjir,True,1.0,2,0,0,12824,16,18,995,0,47,17,0,9,0
+dde873b9-a52e-45ba-9475-6ab617b3e71b,2025-11-26 11:13:32.396,48,11,2025,11,Aceh,11.16,Aceh Tamiang,1010,Banjir,Banjir,True,1.0,101,0,18,168536,18267,17028,39793,0,489,285,16,62,1
+ada99868-a0a2-464f-bd88-1cc2169a984c,2025-11-26 11:07:07.976,48,11,2025,12,Sumatera Utara,12.24,Nias Utara,1010,Banjir,Banjir,True,1.0,0,0,0,632,0,0,0,0,0,0,0,0,0
+00547884-7ad1-470d-9219-e37a68e4f050,2025-11-26 08:40:00.628,48,11,2025,11,Aceh,11.73,Kota Lhokseumawe,1010,Banjir,Banjir,True,1.0,5,0,4,100519,141,1198,23,0,145,9,0,0,16
+0d0b7a57-5b4f-4d0c-9aa2-628e395f9fc2,2025-11-26 07:30:00.328,48,11,2025,11,Aceh,11.06,Aceh Besar,1010,Banjir,Banjir,True,1.0,0,0,0,3054,0,0,0,0,5,1,0,0,5
+320affe5-24d5-41ed-9939-34c63bca738c,2025-11-26 07:30:00.316,48,11,2025,11,Aceh,11.15,Nagan Raya,1010,Banjir,Banjir,True,1.0,1,3,1476,25677,705,73,201,0,44,14,15,1,1
+dbc1c5f8-6a4c-4769-ac3d-9aab1d027f10,2025-11-26 06:00:00.508,48,11,2025,11,Aceh,11.10,Aceh Singkil,1010,Banjir,Banjir,True,1.0,0,0,0,40780,109,340,2982,0,93,15,12,8,23
+49f3fcf2-c2c0-4d82-878d-155eebaec3bd,2025-11-26 06:00:00.389,48,11,2025,12,Sumatera Utara,12.05,Langkat,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,16,0,0,455892,714,728,1995,0,0,0,0,0,10
+1100cc63-1338-4aa9-8750-a3a84a4ca221,2025-11-25 22:45:00.505,48,11,2025,11,Aceh,11.13,Gayo Lues,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,5,0,0,108811,3089,464,465,0,47,24,2,2,38
+fa217afb-70be-46bc-a2f4-d5f9a669c5d0,2025-11-25 22:00:00.537,48,11,2025,11,Aceh,11.18,Pidie Jaya,1010,Banjir,Banjir,True,1.0,30,0,1823,22428,1193,1256,2124,0,102,20,8,31,22
+d2be6749-a4e7-4657-a53b-79b87a1df254,2025-11-25 18:00:00.638,48,11,2025,12,Sumatera Utara,12.16,Humbang Hasundutan,1012,Banjir Bandang,Banjir,True,1.0,10,1,0,6580,45,35,137,0,1,3,1,0,6
+b11503df-710a-4ac3-86f0-4429c9369ea5,2025-11-25 16:58:39.838,48,11,2025,12,Sumatera Utara,12.04,Nias,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,2,0,0,0,5,5,2,0,0,0,0,0,0
+81692a8b-906f-4ae5-a1c3-86bcae89675a,2025-11-25 15:51:56.290,48,11,2025,12,Sumatera Utara,12.15,Pakpak Bharat,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,2,0,0,1835,2,6,9,0,0,0,0,0,0
+1092d566-7414-436a-89e5-53d2c2d78b01,2025-11-25 13:05:05.763,48,11,2025,11,Aceh,11.05,Aceh Barat,1020,Tanah Longsor,Longsor,True,1.0,0,0,0,1705,0,0,0,0,0,0,0,0,0
+16fb5d91-3d24-46e8-a504-5629bfac9062,2025-11-25 11:46:00.817,48,11,2025,11,Aceh,11.04,Aceh Tengah,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,25,3,58,235062,1945,474,1154,0,59,43,4,38,61
+d74946b2-fab3-4f9b-a283-3617b285235d,2025-11-25 11:00:00.249,48,11,2025,12,Sumatera Utara,12.13,Mandailing Natal,1040,Cuaca Ekstrem,Cuaca ekstrem,True,1.0,0,0,0,65,0,0,13,0,1,0,0,0,0
+83772875-38a8-4f77-b3a2-3fc054ab21dc,2025-11-25 10:20:00.797,48,11,2025,11,Aceh,11.74,Kota Langsa,1010,Banjir,Banjir,True,1.0,5,0,0,160045,109,78,2520,0,260,21,6,0,4
+c3d00960-151b-42dd-b33b-bc4e669b3300,2025-11-25 09:00:00.056,48,11,2025,12,Sumatera Utara,12.02,Tapanuli Utara,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,36,2,3,14033,217,127,613,0,0,0,0,0,25
+c72e6f9e-de29-4d07-87de-48f3b460695d,2025-11-25 08:00:00.010,48,11,2025,12,Sumatera Utara,12.77,Kota Padang Sidempuan,1010,Banjir,Banjir,True,1.0,1,0,0,1702,1133,0,0,472,0,0,0,0,0
+ee48255d-8d1b-49ca-a9d2-ddb8c69190e8,2025-11-24 21:30:00.223,48,11,2025,12,Sumatera Utara,12.73,Kota Sibolga,1010,Banjir,Banjir,True,1.0,55,0,68,91751,376,71,196,0,0,0,0,0,7
+57f1659e-437c-4d68-8b9f-f99f4108c163,2025-11-24 21:00:00.039,48,11,2025,12,Sumatera Utara,12.03,Tapanuli Selatan,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,93,4,160,279974,1832,126,188,0,28,16,0,0,1
+3b7f7284-0c8e-4b23-a26b-7a9c73fdb547,2025-11-24 14:34:23.184,48,11,2025,12,Sumatera Utara,12.14,Nias Selatan,1010,Banjir,Banjir,True,1.0,1,0,0,33397,57,6,66,0,6,3,8,0,3
+fae29aa2-dbb2-4426-b248-de15cf7db7fa,2025-11-24 10:00:00.148,48,11,2025,13,Sumatera Barat,13.75,Kota Bukittinggi,1022,Gerakan Tanah,Longsor,True,1.0,0,0,0,68,0,0,0,0,0,0,0,0,0
+31029f47-dda2-4b0d-b49d-4e39d8f2229d,2025-11-24 06:19:00.259,48,11,2025,13,Sumatera Barat,13.77,Kota Pariaman,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,0,0,0,7662,10,3,42,1638,41,1,1,0,4
+4ea98157-6c68-4cb4-b1d4-f8c7afd4e716,2025-11-24 06:00:00.852,48,11,2025,11,Aceh,11.01,Aceh Selatan,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,0,0,0,5940,14,110,749,0,40,10,0,3,24
+a6c1c050-08d9-4b3e-becd-5b47819c92c4,2025-11-24 06:00:00.372,48,11,2025,13,Sumatera Barat,13.01,Pesisir Selatan,1010,Banjir,Banjir,True,1.0,0,0,0,74523,221,58,99,18728,78,52,1,5,0
+0e7f115a-d3f7-44ca-8b9c-e60974979cc6,2025-11-24 04:35:00.579,48,11,2025,13,Sumatera Barat,13.71,Kota Padang,1010,Banjir,Banjir,True,1.0,11,2,31,27153,552,2217,2981,0,29,4,2,3,10
+f966f7cd-6ec5-4b8b-81d0-d0ab875417b0,2025-11-24 02:30:00.496,48,11,2025,13,Sumatera Barat,13.07,Lima Puluh Kota,1010,Banjir,Banjir,True,1.0,0,0,0,1243,350,44,79,0,4,1,4,0,38
+d44d17ef-86c3-45f5-a98b-19b0ea27b561,2025-11-23 18:00:00.148,47,11,2025,12,Sumatera Utara,12.01,Tapanuli Tengah,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,131,33,11,296453,2381,1565,14045,0,30,0,0,0,4
+7961cdc2-18d7-4406-9261-82e7873d78fa,2025-11-23 10:15:00.762,47,11,2025,13,Sumatera Barat,13.04,Tanah Datar,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,1,0,5,6131,136,120,191,3347,6,20,1,9,22
+576347d7-967e-4f3f-8b45-5c370220a4fa,2025-11-23 09:28:36.202,47,11,2025,13,Sumatera Barat,13.06,Agam,1012,Banjir Bandang,Banjir,True,1.0,197,36,255,18279,2730,110,265,2282,52,1,1,0,34
+0ce48e05-89fc-44ec-8e55-439439a0dd31,2025-11-23 02:00:00.219,47,11,2025,11,Aceh,11.11,Bireuen,1010,Banjir,Banjir,True,1.0,40,3,4,3869,4235,4403,14710,0,213,22,21,0,30
+7079db03-6567-4d88-80e3-9fde5b45658a,2025-11-22 08:00:00.758,47,11,2025,12,Sumatera Utara,12.13,Mandailing Natal,1013,Banjir dan Tanah Longsor,Banjir,True,1.0,0,0,0,13072,1,544,1943,0,0,0,0,0,6
+c2baa8e3-4513-4b9f-8c72-ffda912e3dfa,2025-11-22 08:00:00.444,47,11,2025,13,Sumatera Barat,13.05,Padang Pariaman,1010,Banjir,Banjir,True,1.0,35,0,0,33401,539,347,2668,5045,56,3,1,0,29
+9942106c-538d-479f-9c19-f3ac08c3a06c,2025-11-22 07:32:00.524,47,11,2025,11,Aceh,11.08,Aceh Utara,1010,Banjir,Banjir,True,1.0,247,4,920,371683,9707,26390,62888,0,728,91,19,102,63
+40b76943-0480-49ef-904c-bd9142361442,2025-11-22 06:00:00.615,47,11,2025,11,Aceh,11.03,Aceh Timur,1010,Banjir,Banjir,True,1.0,58,0,0,268275,3844,5484,16589,0,272,33,29,0,31
+4f3c19ea-5f1e-44b2-b769-eae8d8795ce8,2025-11-21 14:35:00.242,47,11,2025,12,Sumatera Utara,12.71,Kota Medan,2020,Kebakaran Gedung dan Permukiman,Kebakaran permukiman,True,1.0,0,0,0,40,0,13,0,0,0,0,0,0,0
+0b0e535f-496e-4233-8f0a-ce47c3a3d38a,2025-11-19 19:10:00.332,47,11,2025,12,Sumatera Utara,12.71,Kota Medan,1040,Cuaca Ekstrem,Cuaca ekstrem,True,1.0,0,0,0,56,59,55,103,0,0,0,0,0,0
+ca7fa5f1-534d-44ee-891b-85bd2a457f73,2025-11-18 07:00:00.139,47,11,2025,11,Aceh,11.14,Aceh Jaya,1010,Banjir,Banjir,True,1.0,0,0,0,1275,0,75,0,0,0,0,0,0,0
+3ca7ff22-00f8-4504-9360-c8e3442823cb,2025-11-17 16:30:00.360,47,11,2025,11,Aceh,11.13,Gayo Lues,1010,Banjir,Banjir,True,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0339de15-ee16-48db-a835-d63491c7469a,2025-11-15 10:21:27.729,46,11,2025,12,Sumatera Utara,12.09,Asahan,1010,Banjir,Banjir,True,1.0,0,0,0,50,0,0,0,10,0,0,0,0,0
+9956d8e0-bdae-45ec-8fac-4c0dcd544c52,2025-11-13 16:00:00.705,46,11,2025,11,Aceh,11.03,Aceh Timur,1010,Banjir,Banjir,True,1.0,0,0,0,200,0,0,0,40,0,0,0,0,0
+3409187a-e275-46a2-8774-58fd3ed4895f,2025-11-11 16:30:00.574,46,11,2025,11,Aceh,11.14,Aceh Jaya,1010,Banjir,Banjir,True,1.0,0,0,0,648,0,0,0,270,0,0,0,0,0
+900e7812-418f-479b-8a83-48659a6cd299,2025-11-11 15:00:00.707,46,11,2025,12,Sumatera Utara,12.05,Langkat,1010,Banjir,Banjir,True,1.0,0,0,0,350,0,0,0,70,0,0,0,0,0
+b5c8e6e3-ca6e-44cd-8cc9-c01705a2500f,2025-11-11 14:05:00.981,46,11,2025,11,Aceh,11.06,Aceh Besar,1010,Banjir,Banjir,True,1.0,0,0,0,252,0,0,0,63,0,0,0,0,0
+4f146331-a927-4d6f-ba9b-99ec02e56857,2025-11-10 23:30:00.875,46,11,2025,12,Sumatera Utara,12.07,Deli Serdang,1010,Banjir,Banjir,True,1.0,0,0,0,948,0,0,0,237,0,0,0,0,0
+da8949c7-e04e-48af-955a-58b9d352a047,2025-11-10 08:00:00.187,46,11,2025,13,Sumatera Barat,13.05,Padang Pariaman,1031,Gelombang Pasang ,Gelombang pasang / Abrasi,True,1.0,0,0,0,60,2,0,0,10,0,0,0,0,0
+3d39324e-913f-45fc-9e4a-7fd9794a6c69,2025-11-06 22:00:00.131,45,11,2025,13,Sumatera Barat,13.71,Kota Padang,1030,Gelombang Pasang / Abrasi,Gelombang pasang / Abrasi,True,1.0,0,0,0,40,0,0,0,8,0,0,0,0,0
+373294d5-b6e5-491c-adcd-c78d7e0348ba,2025-11-05 11:20:00.794,45,11,2025,11,Aceh,11.05,Aceh Barat,2020,Kebakaran Gedung dan Permukiman,Kebakaran permukiman,True,1.0,2,0,0,30,6,0,0,0,0,0,0,0,0
+3de1fbf6-3dc5-419c-8470-18569578b529,2025-11-04 04:30:00.238,45,11,2025,11,Aceh,11.14,Aceh Jaya,1010,Banjir,Banjir,True,1.0,0,0,0,606,0,0,0,216,0,0,0,0,0
+fa1a79ab-20b6-4a88-8a5f-d0e3b4bec566,2025-11-02 01:30:00.963,44,11,2025,11,Aceh,11.03,Aceh Timur,1010,Banjir,Banjir,True,1.0,0,0,0,275,0,0,0,55,0,0,0,0,0
+dba26ceb-76d2-4295-8b51-2e3bda4a5ca1,2025-10-24 08:00:00.383,43,10,2025,13,Sumatera Barat,13.05,Padang Pariaman,1040,Cuaca Ekstrem,Cuaca ekstrem,True,1.0,0,0,0,50,0,0,10,0,0,0,0,0,0
+6bade48f-5ede-4fdf-8ade-2110d611650c,2025-10-20 09:45:00.921,43,10,2025,12,Sumatera Utara,12.78,Kota Gunungsitoli,1010,Banjir,Banjir,True,1.0,0,0,0,310,0,0,0,86,0,0,0,0,0
+2c571630-011b-46ec-bb86-78080b80b2e5,2025-10-20 08:30:00.774,43,10,2025,12,Sumatera Utara,12.24,Nias Utara,1010,Banjir,Banjir,True,1.0,0,0,0,540,0,0,0,108,0,0,0,0,0
+55bfab9f-63f1-4da6-b527-63b1f2eb8cae,2025-10-20 02:00:00.831,43,10,2025,12,Sumatera Utara,12.01,Tapanuli Tengah,1030,Gelombang Pasang / Abrasi,Gelombang pasang / Abrasi,True,1.0,0,0,0,165,0,0,0,16,0,0,0,0,0
+6db3c8b2-8247-4f1c-b533-eafa45550f4a,2025-10-18 04:30:00.484,42,10,2025,11,Aceh,11.14,Aceh Jaya,1010,Banjir,Banjir,True,1.0,0,0,0,5613,0,0,0,1776,0,0,0,0,0
+d6e2b26e-9543-47e7-b968-7f3e6b3ed3ad,2025-10-17 17:50:00.202,42,10,2025,11,Aceh,11.05,Aceh Barat,1010,Banjir,Banjir,True,1.0,1,0,0,993,0,0,0,305,0,0,0,0,0
+ccb04e81-c570-4239-bee6-3ecccef95f7b,2025-10-16 16:20:00.565,42,10,2025,12,Sumatera Utara,12.07,Deli Serdang,1010,Banjir,Banjir,True,0.5,0,0,0,538,0,0,0,150,0,0,0,0,0
+ecc89c57-3935-475d-bcd7-42c28d7c3064,2025-10-16 05:00:00.863,42,10,2025,12,Sumatera Utara,12.07,Deli Serdang,1010,Banjir,Banjir,True,0.5,0,0,0,3304,0,0,0,891,0,0,0,0,0
+d65a6a4c-6528-443b-87d5-4a1563b362d7,2025-10-14 05:30:00.486,42,10,2025,12,Sumatera Utara,12.18,Serdang Bedagai,1010,Banjir,Banjir,True,1.0,0,0,0,16510,0,0,0,1272,0,0,0,0,0
+39423d06-8eed-4fea-9770-8293412683e2,2025-10-12 13:00:00.163,41,10,2025,12,Sumatera Utara,12.07,Deli Serdang,1010,Banjir,Banjir,True,1.0,0,0,0,1775,0,0,0,355,0,0,0,0,0
+f5aab6df-11fa-49c3-9a68-41009456b6d5,2025-10-12 12:00:00.619,41,10,2025,12,Sumatera Utara,12.76,Kota Tebing Tinggi,1010,Banjir,Banjir,True,1.0,0,0,0,3204,0,0,0,810,0,0,0,0,0
+a5ab3bad-de38-4dfe-bfb9-9dfac50b77ae,2025-10-12 10:30:00.256,41,10,2025,12,Sumatera Utara,12.18,Serdang Bedagai,1010,Banjir,Banjir,True,1.0,0,0,0,135,0,0,0,45,0,0,0,0,0
+c806d94d-3873-47c2-b8e6-d0abe6d87920,2025-10-12 07:30:00.465,41,10,2025,12,Sumatera Utara,12.19,Batu Bara,1010,Banjir,Banjir,True,1.0,0,0,0,350,0,0,0,65,0,0,0,0,0
+e1405405-b395-40f6-925a-e0c7bb5b5a72,2025-10-11 23:00:00.140,41,10,2025,12,Sumatera Utara,12.71,Kota Medan,1010,Banjir,Banjir,True,1.0,0,0,0,11686,0,0,0,3361,0,0,0,0,0
+f4af56be-2e8d-4a17-a1a3-386b62f2005c,2025-10-10 20:30:00.100,41,10,2025,12,Sumatera Utara,12.08,Simalungun,1010,Banjir,Banjir,True,1.0,0,0,0,600,0,0,0,120,0,0,0,0,0
+a18356c2-253a-421d-aff4-39fe4aa6f234,2025-10-09 22:00:00.406,41,10,2025,12,Sumatera Utara,12.19,Batu Bara,1041,Puting Beliung,Cuaca ekstrem,True,1.0,0,0,0,65,0,2,11,0,0,1,0,0,0
+c2ac5fed-981d-48a1-9f0f-438def43275d,2025-10-09 21:30:00.582,41,10,2025,12,Sumatera Utara,12.18,Serdang Bedagai,1042,Angin Kencang,Cuaca ekstrem,True,1.0,0,0,0,81,0,0,27,0,0,0,1,0,0
+71dd0b7d-71c0-4a4e-9b15-a9b887d1d185,2025-10-05 15:38:00.786,40,10,2025,13,Sumatera Barat,13.72,Kota Solok,1040,Cuaca Ekstrem,Cuaca ekstrem,True,1.0,0,0,0,1130,74,52,100,0,0,0,0,5,0
